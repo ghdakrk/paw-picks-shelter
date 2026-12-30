@@ -1,0 +1,74 @@
+{
+ "demo/photos/malee-1.jpg": {
+  "appeal": 44.2532,
+  "pct": 0.7797,
+  "attrs": {
+   "Subject Focus": 0.004,
+   "Eyes": 0.868,
+   "Face": 0.991,
+   "Near": 0.9966,
+   "Action": 0.0009,
+   "Accessory": 0.0549,
+   "Group": 0.0022,
+   "Collage": 0.0003,
+   "Human": 0.0084,
+   "Occlusion": 0.02,
+   "Info": 0.0026,
+   "Blur": 0.0662
+  }
+ },
+ "demo/photos/malee-2.jpg": {
+  "appeal": 49.5989,
+  "pct": 0.8797,
+  "attrs": {
+   "Subject Focus": 0.0015,
+   "Eyes": 0.6467,
+   "Face": 0.9853,
+   "Near": 0.9878,
+   "Action": 0.0018,
+   "Accessory": 0.087,
+   "Group": 0.0057,
+   "Collage": 0.0017,
+   "Human": 0.002,
+   "Occlusion": 0.0043,
+   "Info": 0.0087,
+   "Blur": 0.1543
+  }
+ },
+ "demo/photos/malee-3.jpg": {
+  "appeal": 38.3234,
+  "pct": 0.5847,
+  "attrs": {
+   "Subject Focus": 0.0,
+   "Eyes": 0.203,
+   "Face": 0.8356,
+   "Near": 0.9996,
+   "Action": 0.0014,
+   "Accessory": 0.2121,
+   "Group": 0.0005,
+   "Collage": 0.0006,
+   "Human": 0.9929,
+   "Occlusion": 0.9988,
+   "Info": 0.0042,
+   "Blur": 0.5972
+  }
+ },
+ "demo/photos/malee-4.jpg": {
+  "appeal": 41.8499,
+  "pct": 0.7119,
+  "attrs": {
+   "Subject Focus": 0.0007,
+   "Eyes": 0.5559,
+   "Face": 0.9515,
+   "Near": 0.9975,
+   "Action": 0.0099,
+   "Accessory": 0.0278,
+   "Group": 0.0214,
+   "Collage": 0.0007,
+   "Human": 0.0016,
+   "Occlusion": 0.9149,
+   "Info": 0.0137,
+   "Blur": 0.0708
+  }
+ }
+}
